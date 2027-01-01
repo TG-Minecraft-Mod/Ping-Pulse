@@ -73,7 +73,8 @@ public final class Config {
         Properties p = new Properties();
         try (FileInputStream in = new FileInputStream(file)) {
             p.load(in);
-        } catch (IOException ignored) {
+        } catch (IOException | IllegalArgumentException ignored) {
+            // Properties.load throws IllegalArgumentException for malformed Unicode escapes.
             return cfg;
         }
         cfg.enabled = bool(p, "enabled", cfg.enabled);

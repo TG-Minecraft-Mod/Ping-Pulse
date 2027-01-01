@@ -91,6 +91,9 @@ public final class CoreTest {
             check(Math.abs(loaded.hudScale - 1.45f) < 0.01f, "loaded hudScale");
             check(loaded.colorGood == 0x11EE88, "loaded colorGood");
             check("[%dms]".equals(loaded.format), "loaded format");
+
+            Files.write(tmp.toPath(), "enabled=false\nformat=\\uZZZZ".getBytes("ISO-8859-1"));
+            check(Config.load(tmp).enabled, "malformed Unicode escapes fall back to defaults");
         } finally {
             tmp.delete();
         }
