@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "ping_pulse",
+    "name": "Ping Pulse",
+    "description": "Numeric tablist ping display and customizable HUD ping badge with color thresholds and NPC filtering.",
+    "version": "${VERSION}",
+    "mcversion": "1.12.2",
+    "authorList": ["TG"],
+    "logoFile": "assets/ping_pulse/icon.png"
+  }
+]

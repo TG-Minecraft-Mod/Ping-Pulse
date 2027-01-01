@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ping_pulse",
+  "version": "${VERSION}",
+  "name": "Ping Pulse",
+  "description": "Numeric tablist ping display and customizable HUD ping badge with color thresholds and NPC filtering.",
+  "authors": ["TG"],
+  "license": "MIT",
+  "icon": "assets/ping_pulse/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "modmenu": ["dev.guardians.pingpulse.fabric.ModMenuEntry"]
+  },
+  "mixins": ["ping_pulse.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": ">=26.1- <26.5-"
+  }
+}

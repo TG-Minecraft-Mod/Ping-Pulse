@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "quilt_loader": {
+    "group": "dev.guardians",
+    "id": "ping_pulse",
+    "version": "${VERSION}",
+    "metadata": {
+      "name": "Ping Pulse",
+      "description": "Numeric tablist ping display and customizable HUD ping badge with color thresholds and NPC filtering.",
+      "contributors": { "TG": "Author" },
+      "license": "MIT",
+      "icon": "assets/ping_pulse/icon.png"
+    },
+    "intermediate_mappings": "net.fabricmc:intermediary",
+    "entrypoints": {
+      "modmenu": ["dev.guardians.pingpulse.fabric.ModMenuEntry"]
+    },
+    "depends": [
+      { "id": "quilt_loader", "versions": ">=0.26.0" },
+      { "id": "minecraft", "versions": ">=26.1- <26.5-" }
+    ]
+  },
+  "minecraft": { "environment": "client" },
+  "mixin": ["ping_pulse.mixins.json"]
+}

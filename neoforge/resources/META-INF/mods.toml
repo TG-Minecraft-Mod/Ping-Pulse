@@ -1,0 +1,30 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "ping_pulse"
+version = "${VERSION}"
+displayName = "Ping Pulse"
+authors = "TG"
+logoFile = "assets/ping_pulse/icon.png"
+description = '''Numeric tablist ping display and customizable HUD ping badge with color thresholds and NPC filtering.'''
+displayTest = "IGNORE_ALL_VERSION"
+[[mixins]]
+config = "ping_pulse.mixins.json"
+
+[[dependencies.ping_pulse]]
+modId = "neoforge"
+type = "required"
+mandatory = true
+versionRange = "[20.2,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.ping_pulse]]
+modId = "minecraft"
+type = "required"
+mandatory = true
+versionRange = "[1.20.2,1.20.5)"
+ordering = "NONE"
+side = "CLIENT"
